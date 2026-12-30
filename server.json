@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.classactionhero/uk-companies",
+  "description": "UK Companies House register: company search, profiles, active PSCs and control-chain tracing.",
+  "title": "UK Companies House",
+  "version": "1.0.2",
+  "websiteUrl": "https://uk-companies-mcp.jzeichner.workers.dev/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uk-companies-mcp.jzeichner.workers.dev/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/classactionhero/uk-companies-mcp",
+    "source": "github"
+  }
+}
