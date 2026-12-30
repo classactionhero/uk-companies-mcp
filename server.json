@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.classactionhero/uk-companies",
-  "description": "UK Companies House register: company search, profiles, active PSCs and control-chain tracing.",
+  "description": "UK Companies House: who owns a company, persons with significant control (PSC), control chains.",
   "title": "UK Companies House",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://uk-companies-mcp.jzeichner.workers.dev/",
   "remotes": [
     {
