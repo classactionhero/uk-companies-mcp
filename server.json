@@ -1,18 +1,18 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.classactionhero/uk-companies",
-  "description": "UK Companies House: who owns a company, persons with significant control (PSC), control chains.",
+  "description": "Search UK companies, directors and beneficial owners (PSC) and trace who controls any UK company \u2014 from the official Companies House register.",
   "title": "UK Companies House",
-  "version": "1.0.3",
-  "websiteUrl": "https://uk-companies-mcp.jzeichner.workers.dev/",
+  "repository": {
+    "url": "https://github.com/classactionhero/uk-companies-mcp",
+    "source": "github"
+  },
+  "version": "1.0.5",
+  "websiteUrl": "https://find-and-update.company-information.service.gov.uk/",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://uk-companies-mcp.jzeichner.workers.dev/mcp"
     }
-  ],
-  "repository": {
-    "url": "https://github.com/classactionhero/uk-companies-mcp",
-    "source": "github"
-  }
+  ]
 }
