@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "app.classactionhero/uk-companies",
-  "description": "Search UK companies, directors and beneficial owners (PSC) and trace who controls any UK company \u2014 from the official Companies House register.",
+  "description": "Search UK companies, directors and beneficial owners (PSC); trace who controls any UK company.",
   "title": "UK Companies House",
   "repository": {
     "url": "https://github.com/classactionhero/uk-companies-mcp",
